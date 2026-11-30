@@ -67,6 +67,7 @@ class PengajuanMagang extends Model
 
     /**
      * Admin diberi peringatan bila mahasiswa (akun / NIM yang sama) sudah mengajukan sebanyak ini.
+     * Bawaan 3: mengajukan 1-2 kali masih wajar, peringatan baru muncul dari pengajuan ketiga.
      * Bisa diubah di config/magang.php: 'ambang_peringatan_pengajuan'.
      */
     public static function ambangPeringatan(): int
